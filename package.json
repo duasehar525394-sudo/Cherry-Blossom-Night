@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "scripts": {
     "dev": "vite"
@@ -8,3 +9,19 @@
   },
   "devDependencies": {}
 }
+=======
+{
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "three": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
+
+
+
+
+>>>>>>> 560af4e185ad5cb70bfd0b4c46c57e17ce4618c0
