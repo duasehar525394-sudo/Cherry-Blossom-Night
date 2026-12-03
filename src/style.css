@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 * {
   margin: 0;
   padding: 0;
@@ -12,18 +11,3 @@ body {
   overflow: hidden;
   background: #050510;
 }
-=======
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html,
-body {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  background: #050510;
-}
->>>>>>> 560af4e185ad5cb70bfd0b4c46c57e17ce4618c0

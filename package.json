@@ -1,7 +1,10 @@
-<<<<<<< HEAD
 {
+  "name": "cherry-blossom-3d",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "vite"
+    "dev": "vite",
+    "build": "vite build"
   },
   "dependencies": {
     "three": "latest",
@@ -9,19 +12,3 @@
   },
   "devDependencies": {}
 }
-=======
-{
-  "scripts": {
-    "dev": "vite"
-  },
-  "dependencies": {
-    "three": "latest",
-    "vite": "latest"
-  },
-  "devDependencies": {}
-}
-
-
-
-
->>>>>>> 560af4e185ad5cb70bfd0b4c46c57e17ce4618c0
