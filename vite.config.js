@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/Cherry-Blossom-/',
+  base: '/Cherry-Blossom-Night/',
 })
